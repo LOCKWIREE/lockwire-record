@@ -1,0 +1,10 @@
+// Cloudflare serves public/ (the record and its headers) and nothing else,
+// and redeploys on every push. The name must match the Worker's name in the
+// Cloudflare dashboard.
+{
+  "name": "lockwire-record",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public"
+  }
+}
