@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-12T16:07:31-05:00",
+ "updated": "2026-12-12T17:07:31-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -657,7 +657,83 @@
   },
   {
    "hash": "55464f937fae0d888528739a2c3c3030a740dd384392ad5785172ceaebab8a0b",
-   "ts": "2026-12-12T11:37:32-05:00"
+   "ts": "2026-12-12T11:37:32-05:00",
+   "nonce": "66e0cdb3344e0c38ac531de885749e42",
+   "price": -160,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "C-1212-7fc806-moneyline",
+     "price": -160,
+     "side": "home"
+    }
+   ],
+   "game": {
+    "id": "C-1212-7fc806",
+    "wire": "C-1212-7fc806",
+    "eventId": "7fc8066f0fe2f9cecfc32e05d3835b70",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-12T17:00:00-05:00",
+    "away": {
+     "name": "Utah Valley",
+     "abbr": "UV",
+     "record": ""
+    },
+    "home": {
+     "name": "Pacific",
+     "abbr": "PACI",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1212-7fc806-moneyline",
+      "gameId": "C-1212-7fc806",
+      "kind": "moneyline",
+      "featured": "home",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": 139,
+        "home": -168
+       },
+       "FD": {
+        "away": 132,
+        "home": -160
+       },
+       "MGM": {
+        "away": 140,
+        "home": -170
+       }
+      },
+      "pin": {
+       "away": 152,
+       "home": -179
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-12T16:37:32-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": 146,
+     "home": -172
+    },
+    "prices": {
+     "DK": {
+      "away": 139,
+      "home": -168
+     },
+     "FD": {
+      "away": 132,
+      "home": -160
+     },
+     "MGM": {
+      "away": 140,
+      "home": -170
+     }
+    }
+   }
   },
   {
    "hash": "4cd47d6baf4f7b2d679ce14da018364fee9e64b96d1963d12e14000bf6d6bb19",
