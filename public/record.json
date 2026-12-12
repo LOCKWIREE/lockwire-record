@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-12T11:37:31-05:00",
+ "updated": "2026-12-12T13:07:33-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -175,7 +175,83 @@
   },
   {
    "hash": "8705bde2a65a871b1281b76dae578311e844ac3c4d248180040ae1f6e3f73722",
-   "ts": "2026-12-12T11:37:32-05:00"
+   "ts": "2026-12-12T11:37:32-05:00",
+   "nonce": "fea2342a3df09968ddaf618f5591195d",
+   "price": -122,
+   "legs": [
+    {
+     "book": "DK",
+     "market": "C-1212-3923a6-moneyline",
+     "price": -122,
+     "side": "away"
+    }
+   ],
+   "game": {
+    "id": "C-1212-3923a6",
+    "wire": "C-1212-3923a6",
+    "eventId": "3923a6d8bee8520043c7c9cc47035b08",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-12T13:00:00-05:00",
+    "away": {
+     "name": "Dartmouth",
+     "abbr": "DART",
+     "record": ""
+    },
+    "home": {
+     "name": "New Hampshire",
+     "abbr": "NH",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1212-3923a6-moneyline",
+      "gameId": "C-1212-3923a6",
+      "kind": "moneyline",
+      "featured": "away",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": -122,
+        "home": 101
+       },
+       "FD": {
+        "away": -122,
+        "home": 104
+       },
+       "MGM": {
+        "away": -125,
+        "home": 105
+       }
+      },
+      "pin": {
+       "away": -133,
+       "home": 114
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-12T12:37:30-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": -130,
+     "home": 111
+    },
+    "prices": {
+     "DK": {
+      "away": -134,
+      "home": 111
+     },
+     "FD": {
+      "away": -122,
+      "home": 104
+     },
+     "MGM": {
+      "away": -125,
+      "home": 105
+     }
+    }
+   }
   },
   {
    "hash": "8dab4ce4e78387c9d2b36c106f4bd928f07509ae64682067202cb3c72f2c27d4",
