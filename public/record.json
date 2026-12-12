@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-12T14:07:31-05:00",
+ "updated": "2026-12-12T15:07:32-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -416,7 +416,84 @@
   },
   {
    "hash": "8e6c9de3a4449fc5963e9e93d3c522982523d9fd72ab57a8d54ac3b1a59f775b",
-   "ts": "2026-12-12T11:37:32-05:00"
+   "ts": "2026-12-12T11:37:32-05:00",
+   "nonce": "6cce21a79e6fdf0e1bb24a43a0801e8e",
+   "price": -108,
+   "legs": [
+    {
+     "book": "DK",
+     "market": "C-1212-1f4875-total@143.5",
+     "price": -108,
+     "side": "over"
+    }
+   ],
+   "game": {
+    "id": "C-1212-1f4875",
+    "wire": "C-1212-1f4875",
+    "eventId": "1f48755aa5254aec6e178bde21d774ba",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-12T15:00:00-05:00",
+    "away": {
+     "name": "UIC",
+     "abbr": "UIC",
+     "record": ""
+    },
+    "home": {
+     "name": "Milwaukee",
+     "abbr": "MILW",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1212-1f4875-total@143.5",
+      "gameId": "C-1212-1f4875",
+      "kind": "total",
+      "line": 143.5,
+      "featured": "over",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "over": -108,
+        "under": -112
+       },
+       "FD": {
+        "over": -110,
+        "under": -110
+       },
+       "MGM": {
+        "over": -110,
+        "under": -110
+       }
+      },
+      "pin": {
+       "over": -120,
+       "under": -101
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-12T14:37:31-05:00",
+    "ref": "PIN",
+    "pin": {
+     "over": -103,
+     "under": -117
+    },
+    "prices": {
+     "DK": {
+      "over": -108,
+      "under": -112
+     },
+     "FD": {
+      "over": -110,
+      "under": -110
+     },
+     "MGM": {
+      "over": -105,
+      "under": -115
+     }
+    }
+   }
   },
   {
    "hash": "f3b44803e2bd840a6b922fade75011c8af86a2c706d608d65ad406472656a60a",
