@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-12T15:07:32-05:00",
+ "updated": "2026-12-12T16:07:31-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -497,11 +497,163 @@
   },
   {
    "hash": "f3b44803e2bd840a6b922fade75011c8af86a2c706d608d65ad406472656a60a",
-   "ts": "2026-12-12T11:37:32-05:00"
+   "ts": "2026-12-12T11:37:32-05:00",
+   "nonce": "c4c7789365587146c7f1012180a736e6",
+   "price": 110,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "C-1212-b94d68-moneyline",
+     "price": 110,
+     "side": "away"
+    }
+   ],
+   "game": {
+    "id": "C-1212-b94d68",
+    "wire": "C-1212-b94d68",
+    "eventId": "b94d68ab24c9820c7d3255829c76ee90",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-12T16:00:00-05:00",
+    "away": {
+     "name": "Stephen F. Austin",
+     "abbr": "SFA",
+     "record": ""
+    },
+    "home": {
+     "name": "Louisiana Tech",
+     "abbr": "LT",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1212-b94d68-moneyline",
+      "gameId": "C-1212-b94d68",
+      "kind": "moneyline",
+      "featured": "away",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": 100,
+        "home": -120
+       },
+       "FD": {
+        "away": 110,
+        "home": -132
+       },
+       "MGM": {
+        "away": 100,
+        "home": -120
+       }
+      },
+      "pin": {
+       "away": -103,
+       "home": -114
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-12T15:37:37-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": -105,
+     "home": -111
+    },
+    "prices": {
+     "DK": {
+      "away": -104,
+      "home": -116
+     },
+     "FD": {
+      "away": -104,
+      "home": -115
+     },
+     "MGM": {
+      "away": -105,
+      "home": -115
+     }
+    }
+   }
   },
   {
    "hash": "8a0da7fc3eebe958226c0fd57189c3f67b56740cdde9e8d858ebe3d38dd31c54",
-   "ts": "2026-12-12T11:37:32-05:00"
+   "ts": "2026-12-12T11:37:32-05:00",
+   "nonce": "ab0b4d190c6e8922d9d2948727b5432d",
+   "price": -172,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "C-1212-e0b3cc-moneyline",
+     "price": -172,
+     "side": "home"
+    }
+   ],
+   "game": {
+    "id": "C-1212-e0b3cc",
+    "wire": "C-1212-e0b3cc",
+    "eventId": "e0b3cc0925689c74119278e257f13e3d",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-12T16:00:00-05:00",
+    "away": {
+     "name": "Norfolk St.",
+     "abbr": "NSU",
+     "record": ""
+    },
+    "home": {
+     "name": "Hampton",
+     "abbr": "HAMP",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1212-e0b3cc-moneyline",
+      "gameId": "C-1212-e0b3cc",
+      "kind": "moneyline",
+      "featured": "home",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": 150,
+        "home": -182
+       },
+       "FD": {
+        "away": 142,
+        "home": -172
+       },
+       "MGM": {
+        "away": 150,
+        "home": -185
+       }
+      },
+      "pin": {
+       "away": 163,
+       "home": -193
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-12T15:37:37-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": 164,
+     "home": -194
+    },
+    "prices": {
+     "DK": {
+      "away": 166,
+      "home": -202
+     },
+     "FD": {
+      "away": 168,
+      "home": -205
+     },
+     "MGM": {
+      "away": 165,
+      "home": -200
+     }
+    }
+   }
   },
   {
    "hash": "55464f937fae0d888528739a2c3c3030a740dd384392ad5785172ceaebab8a0b",
