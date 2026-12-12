@@ -2,15 +2,168 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-11T11:37:35-05:00",
+ "updated": "2026-12-11T19:37:31-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
-   "ts": "2026-12-11T11:37:37-05:00"
+   "ts": "2026-12-11T11:37:37-05:00",
+   "nonce": "ecb7b7cb7f212acfc9b7acd775962f93",
+   "price": -115,
+   "legs": [
+    {
+     "book": "MGM",
+     "market": "H-1211-07afdf-moneyline",
+     "price": -115,
+     "side": "home"
+    }
+   ],
+   "game": {
+    "id": "H-1211-07afdf",
+    "wire": "H-1211-07afdf",
+    "eventId": "07afdff9a3d27435fe0f66e6b6c563e5",
+    "sport": "NHL",
+    "kickoff": "2026-12-11T19:10:00-05:00",
+    "away": {
+     "name": "N.Y. Rangers",
+     "abbr": "NYR",
+     "record": ""
+    },
+    "home": {
+     "name": "Detroit",
+     "abbr": "DET",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "H-1211-07afdf-moneyline",
+      "gameId": "H-1211-07afdf",
+      "kind": "moneyline",
+      "featured": "home",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": 102,
+        "home": -122
+       },
+       "FD": {
+        "away": 106,
+        "home": -128
+       },
+       "MGM": {
+        "away": -105,
+        "home": -115
+       }
+      },
+      "pin": {
+       "away": 112,
+       "home": -124
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-11T18:37:35-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": 116,
+     "home": -128
+    },
+    "prices": {
+     "DK": {
+      "away": 110,
+      "home": -130
+     },
+     "FD": {
+      "away": 108,
+      "home": -130
+     },
+     "MGM": {
+      "away": 110,
+      "home": -130
+     }
+    }
+   }
   },
   {
    "hash": "7b12f0fbac893a8d8187977232620b28c27322db648a958cf1f28a4b14725f4c",
-   "ts": "2026-12-11T11:37:37-05:00"
+   "ts": "2026-12-11T11:37:37-05:00",
+   "nonce": "4dafb2a897d5fc6c71e54d3a93fe1a50",
+   "price": 140,
+   "legs": [
+    {
+     "book": "MGM",
+     "market": "H-1211-4563ee-spread@-1.5",
+     "price": 140,
+     "side": "home"
+    }
+   ],
+   "game": {
+    "id": "H-1211-4563ee",
+    "wire": "H-1211-4563ee",
+    "eventId": "4563ee054876f9ae7b70e88f7c86041f",
+    "sport": "NHL",
+    "kickoff": "2026-12-11T19:10:00-05:00",
+    "away": {
+     "name": "Calgary",
+     "abbr": "CGY",
+     "record": ""
+    },
+    "home": {
+     "name": "Philadelphia",
+     "abbr": "PHI",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "H-1211-4563ee-spread@-1.5",
+      "gameId": "H-1211-4563ee",
+      "kind": "spread",
+      "line": -1.5,
+      "featured": "home",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": -155,
+        "home": 130
+       },
+       "FD": {
+        "away": -158,
+        "home": 128
+       },
+       "MGM": {
+        "away": -170,
+        "home": 140
+       }
+      },
+      "pin": {
+       "away": -148,
+       "home": 131
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-11T18:37:35-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": -142,
+     "home": 126
+    },
+    "prices": {
+     "DK": {
+      "away": -142,
+      "home": 120
+     },
+     "FD": {
+      "away": -140,
+      "home": 114
+     },
+     "MGM": {
+      "away": -150,
+      "home": 125
+     }
+    }
+   }
   }
  ]
 }
