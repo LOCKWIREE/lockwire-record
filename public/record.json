@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-12T13:37:37-05:00",
+ "updated": "2026-12-12T14:07:31-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -336,7 +336,83 @@
   },
   {
    "hash": "901995d82b6ce377449965408d9407c47c9e672e70975e5b30df62607d15b6d8",
-   "ts": "2026-12-12T11:37:32-05:00"
+   "ts": "2026-12-12T11:37:32-05:00",
+   "nonce": "cd62fe7577e4925af55521ecafb8eaa6",
+   "price": -240,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "C-1212-baeb97-moneyline",
+     "price": -240,
+     "side": "home"
+    }
+   ],
+   "game": {
+    "id": "C-1212-baeb97",
+    "wire": "C-1212-baeb97",
+    "eventId": "baeb97a452f96a15e335524f4d18e512",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-12T14:00:00-05:00",
+    "away": {
+     "name": "Central Michigan",
+     "abbr": "CM",
+     "record": ""
+    },
+    "home": {
+     "name": "Eastern Michigan",
+     "abbr": "EM",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1212-baeb97-moneyline",
+      "gameId": "C-1212-baeb97",
+      "kind": "moneyline",
+      "featured": "home",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": 223,
+        "home": -275
+       },
+       "FD": {
+        "away": 198,
+        "home": -240
+       },
+       "MGM": {
+        "away": 220,
+        "home": -275
+       }
+      },
+      "pin": {
+       "away": 230,
+       "home": -278
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-12T13:37:37-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": 212,
+     "home": -255
+    },
+    "prices": {
+     "DK": {
+      "away": 216,
+      "home": -266
+     },
+     "FD": {
+      "away": 195,
+      "home": -240
+     },
+     "MGM": {
+      "away": 200,
+      "home": -250
+     }
+    }
+   }
   },
   {
    "hash": "8e6c9de3a4449fc5963e9e93d3c522982523d9fd72ab57a8d54ac3b1a59f775b",
