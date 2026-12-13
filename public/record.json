@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-13T15:07:31-05:00",
+ "updated": "2026-12-13T16:07:31-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -1088,7 +1088,83 @@
   },
   {
    "hash": "fe6af13d648295b7dbaf2dbca1a1fade2da00f0d3446a2646e141a628eb89c79",
-   "ts": "2026-12-13T11:37:31-05:00"
+   "ts": "2026-12-13T11:37:31-05:00",
+   "nonce": "ddf1304d39c8c3ebc1cea5901aaae5bd",
+   "price": -160,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "C-1213-47e5a1-moneyline",
+     "price": -160,
+     "side": "home"
+    }
+   ],
+   "game": {
+    "id": "C-1213-47e5a1",
+    "wire": "C-1213-47e5a1",
+    "eventId": "47e5a1c5b9671ed88a2ed93380a2c7ef",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-13T16:00:00-05:00",
+    "away": {
+     "name": "Northeastern",
+     "abbr": "NORT",
+     "record": ""
+    },
+    "home": {
+     "name": "Vermont",
+     "abbr": "VERM",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1213-47e5a1-moneyline",
+      "gameId": "C-1213-47e5a1",
+      "kind": "moneyline",
+      "featured": "home",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": 144,
+        "home": -175
+       },
+       "FD": {
+        "away": 134,
+        "home": -160
+       },
+       "MGM": {
+        "away": 140,
+        "home": -170
+       }
+      },
+      "pin": {
+       "away": 152,
+       "home": -179
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-13T15:37:31-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": 146,
+     "home": -172
+    },
+    "prices": {
+     "DK": {
+      "away": 144,
+      "home": -175
+     },
+     "FD": {
+      "away": 134,
+      "home": -160
+     },
+     "MGM": {
+      "away": 140,
+      "home": -170
+     }
+    }
+   }
   },
   {
    "hash": "2299388f6303e2e4717f3e4dceb07929089f60a466e661332f623c2c939b4e29",
