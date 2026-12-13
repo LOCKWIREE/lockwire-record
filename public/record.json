@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-12T19:37:32-05:00",
+ "updated": "2026-12-12T22:37:32-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -818,7 +818,83 @@
   },
   {
    "hash": "dd9807aeb4424b9f811aa8f8a787ab99f53f873ddba4042d0257bbcdf25e91a1",
-   "ts": "2026-12-12T11:37:32-05:00"
+   "ts": "2026-12-12T11:37:32-05:00",
+   "nonce": "78cdada3a122bf45628bbcd8128019bf",
+   "price": 240,
+   "legs": [
+    {
+     "book": "MGM",
+     "market": "H-1212-5f054b-moneyline",
+     "price": 240,
+     "side": "away"
+    }
+   ],
+   "game": {
+    "id": "H-1212-5f054b",
+    "wire": "H-1212-5f054b",
+    "eventId": "5f054b2711b045e762f56ce49f345520",
+    "sport": "NHL",
+    "kickoff": "2026-12-12T22:10:00-05:00",
+    "away": {
+     "name": "Vancouver",
+     "abbr": "VAN",
+     "record": ""
+    },
+    "home": {
+     "name": "Los Angeles",
+     "abbr": "LAK",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "H-1212-5f054b-moneyline",
+      "gameId": "H-1212-5f054b",
+      "kind": "moneyline",
+      "featured": "away",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": 215,
+        "home": -265
+       },
+       "FD": {
+        "away": 215,
+        "home": -265
+       },
+       "MGM": {
+        "away": 240,
+        "home": -300
+       }
+      },
+      "pin": {
+       "away": 214,
+       "home": -244
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-12T21:37:31-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": 222,
+     "home": -253
+    },
+    "prices": {
+     "DK": {
+      "away": 210,
+      "home": -258
+     },
+     "FD": {
+      "away": 210,
+      "home": -260
+     },
+     "MGM": {
+      "away": 220,
+      "home": -275
+     }
+    }
+   }
   }
  ]
 }
