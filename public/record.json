@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-13T13:07:30-05:00",
+ "updated": "2026-12-13T15:07:31-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -1015,7 +1015,76 @@
   },
   {
    "hash": "7fc127be331f7df921a798e97355d47c19bfebd27e4493738883b95ac05212b1",
-   "ts": "2026-12-13T11:37:31-05:00"
+   "ts": "2026-12-13T11:37:31-05:00",
+   "nonce": "7e2bd06657cf4ff86869a71dff34bcc4",
+   "price": -104,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "C-1213-ca17ea-spread@-38.5",
+     "price": -104,
+     "side": "away"
+    }
+   ],
+   "game": {
+    "id": "C-1213-ca17ea",
+    "wire": "C-1213-ca17ea",
+    "eventId": "ca17eab887577e9a72fef49efa359014",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-13T15:00:00-05:00",
+    "away": {
+     "name": "Coppin St.",
+     "abbr": "CSU",
+     "record": ""
+    },
+    "home": {
+     "name": "West Virginia",
+     "abbr": "WV",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1213-ca17ea-spread@-38.5",
+      "gameId": "C-1213-ca17ea",
+      "kind": "spread",
+      "line": -38.5,
+      "featured": "away",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": -112,
+        "home": -108
+       },
+       "FD": {
+        "away": -104,
+        "home": -118
+       },
+       "MGM": {
+        "away": -110,
+        "home": -110
+       }
+      },
+      "pin": {
+       "away": -114,
+       "home": -102
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-13T14:37:32-05:00",
+    "ref": "median",
+    "prices": {
+     "DK": {
+      "away": -115,
+      "home": -105
+     },
+     "MGM": {
+      "away": -110,
+      "home": -110
+     }
+    }
+   }
   },
   {
    "hash": "fe6af13d648295b7dbaf2dbca1a1fade2da00f0d3446a2646e141a628eb89c79",
