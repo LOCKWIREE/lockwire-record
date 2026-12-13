@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-12T17:07:31-05:00",
+ "updated": "2026-12-12T19:37:32-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -737,7 +737,84 @@
   },
   {
    "hash": "4cd47d6baf4f7b2d679ce14da018364fee9e64b96d1963d12e14000bf6d6bb19",
-   "ts": "2026-12-12T11:37:32-05:00"
+   "ts": "2026-12-12T11:37:32-05:00",
+   "nonce": "b0c5ee4be2d1e8c260a5ad38ca884643",
+   "price": -200,
+   "legs": [
+    {
+     "book": "MGM",
+     "market": "H-1212-9b364c-spread@-1.5",
+     "price": -200,
+     "side": "away"
+    }
+   ],
+   "game": {
+    "id": "H-1212-9b364c",
+    "wire": "H-1212-9b364c",
+    "eventId": "9b364c91baaa73e1c8f6e30294dcaf0e",
+    "sport": "NHL",
+    "kickoff": "2026-12-12T19:10:00-05:00",
+    "away": {
+     "name": "Edmonton",
+     "abbr": "EDM",
+     "record": ""
+    },
+    "home": {
+     "name": "Ottawa",
+     "abbr": "OTT",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "H-1212-9b364c-spread@-1.5",
+      "gameId": "H-1212-9b364c",
+      "kind": "spread",
+      "line": -1.5,
+      "featured": "away",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": -225,
+        "home": 185
+       },
+       "FD": {
+        "away": -225,
+        "home": 180
+       },
+       "MGM": {
+        "away": -200,
+        "home": 165
+       }
+      },
+      "pin": {
+       "away": -221,
+       "home": 191
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-12T18:37:31-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": -217,
+     "home": 188
+    },
+    "prices": {
+     "DK": {
+      "away": -225,
+      "home": 185
+     },
+     "FD": {
+      "away": -220,
+      "home": 176
+     },
+     "MGM": {
+      "away": -220,
+      "home": 180
+     }
+    }
+   }
   },
   {
    "hash": "dd9807aeb4424b9f811aa8f8a787ab99f53f873ddba4042d0257bbcdf25e91a1",
