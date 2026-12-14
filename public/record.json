@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-13T16:07:31-05:00",
+ "updated": "2026-12-13T19:07:30-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -1168,7 +1168,83 @@
   },
   {
    "hash": "2299388f6303e2e4717f3e4dceb07929089f60a466e661332f623c2c939b4e29",
-   "ts": "2026-12-13T11:37:31-05:00"
+   "ts": "2026-12-13T11:37:31-05:00",
+   "nonce": "868ee4c8aa6d45697ebe5866e214a738",
+   "price": -152,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "C-1213-bf05b6-moneyline",
+     "price": -152,
+     "side": "away"
+    }
+   ],
+   "game": {
+    "id": "C-1213-bf05b6",
+    "wire": "C-1213-bf05b6",
+    "eventId": "bf05b6dee25a2f3a8e3d2894010908e2",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-13T19:00:06-05:00",
+    "away": {
+     "name": "McNeese",
+     "abbr": "MCNE",
+     "record": ""
+    },
+    "home": {
+     "name": "Loyola Marymount",
+     "abbr": "LM",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1213-bf05b6-moneyline",
+      "gameId": "C-1213-bf05b6",
+      "kind": "moneyline",
+      "featured": "away",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": -175,
+        "home": 144
+       },
+       "FD": {
+        "away": -152,
+        "home": 128
+       },
+       "MGM": {
+        "away": -170,
+        "home": 140
+       }
+      },
+      "pin": {
+       "away": -175,
+       "home": 149
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-13T18:37:32-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": -182,
+     "home": 154
+    },
+    "prices": {
+     "DK": {
+      "away": -185,
+      "home": 152
+     },
+     "FD": {
+      "away": -178,
+      "home": 150
+     },
+     "MGM": {
+      "away": -185,
+      "home": 150
+     }
+    }
+   }
   }
  ]
 }
