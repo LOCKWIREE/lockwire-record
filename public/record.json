@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-14T11:37:34-05:00",
+ "updated": "2026-12-14T19:37:34-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -1264,7 +1264,63 @@
   },
   {
    "hash": "67c84e50989a9dc69c578575f8d70486f9cd8a6bbef477276291c4cba2d9cc33",
-   "ts": "2026-12-14T11:37:36-05:00"
+   "ts": "2026-12-14T11:37:36-05:00",
+   "nonce": "24e8eec1f8c1e52096417db96182d477",
+   "price": -105,
+   "legs": [
+    {
+     "book": "MGM",
+     "market": "H-1214-c4649c-total@6",
+     "price": -105,
+     "side": "under"
+    }
+   ],
+   "game": {
+    "id": "H-1214-c4649c",
+    "wire": "H-1214-c4649c",
+    "eventId": "c4649c4ee56efffa22f0aad2beac71dc",
+    "sport": "NHL",
+    "kickoff": "2026-12-14T19:10:00-05:00",
+    "away": {
+     "name": "Florida",
+     "abbr": "FLA",
+     "record": ""
+    },
+    "home": {
+     "name": "Philadelphia",
+     "abbr": "PHI",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "H-1214-c4649c-total@6",
+      "gameId": "H-1214-c4649c",
+      "kind": "total",
+      "line": 6.0,
+      "featured": "under",
+      "ref": "PIN",
+      "prices": {
+       "MGM": {
+        "over": -115,
+        "under": -105
+       }
+      },
+      "pin": {
+       "over": 102,
+       "under": -115
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-14T18:37:38-05:00",
+    "ref": "PIN",
+    "pin": {
+     "over": 101,
+     "under": -113
+    },
+    "prices": {}
+   }
   }
  ]
 }
