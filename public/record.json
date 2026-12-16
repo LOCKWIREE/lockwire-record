@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-15T11:37:35-05:00",
+ "updated": "2026-12-15T19:07:32-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -1328,7 +1328,84 @@
   },
   {
    "hash": "428d8586ab591210e6f83970a230c73588bfb8351b02ea2ed61cb4a4b56762e3",
-   "ts": "2026-12-15T11:37:37-05:00"
+   "ts": "2026-12-15T11:37:37-05:00",
+   "nonce": "04ce399a411441d8702db5559eb2a807",
+   "price": -104,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "C-1215-41a5a4-spread@-31.5",
+     "price": -104,
+     "side": "away"
+    }
+   ],
+   "game": {
+    "id": "C-1215-41a5a4",
+    "wire": "C-1215-41a5a4",
+    "eventId": "41a5a40dbc80656465c70ad23911616b",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-15T19:00:00-05:00",
+    "away": {
+     "name": "Campbell",
+     "abbr": "CAMP",
+     "record": ""
+    },
+    "home": {
+     "name": "Duke",
+     "abbr": "DUKE",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1215-41a5a4-spread@-31.5",
+      "gameId": "C-1215-41a5a4",
+      "kind": "spread",
+      "line": -31.5,
+      "featured": "away",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": -112,
+        "home": -108
+       },
+       "FD": {
+        "away": -104,
+        "home": -118
+       },
+       "MGM": {
+        "away": -110,
+        "home": -110
+       }
+      },
+      "pin": {
+       "away": -117,
+       "home": 101
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-15T18:37:33-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": -115,
+     "home": -101
+    },
+    "prices": {
+     "DK": {
+      "away": -115,
+      "home": -105
+     },
+     "FD": {
+      "away": -110,
+      "home": -110
+     },
+     "MGM": {
+      "away": -115,
+      "home": -105
+     }
+    }
+   }
   },
   {
    "hash": "a7b84a38f3383f3c112ef812401a81160d4687a77bfa1558c5dbcbe8f869053e",
