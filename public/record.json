@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-15T19:07:32-05:00",
+ "updated": "2026-12-15T23:37:31-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -1409,7 +1409,83 @@
   },
   {
    "hash": "a7b84a38f3383f3c112ef812401a81160d4687a77bfa1558c5dbcbe8f869053e",
-   "ts": "2026-12-15T11:37:37-05:00"
+   "ts": "2026-12-15T11:37:37-05:00",
+   "nonce": "7bb3c3f3a5f2714edd8f8b613918e2c3",
+   "price": -120,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "N-1215-bade13-moneyline",
+     "price": -120,
+     "side": "away"
+    }
+   ],
+   "game": {
+    "id": "N-1215-bade13",
+    "wire": "N-1215-bade13",
+    "eventId": "bade1318616ed803656414ff90a37fb5",
+    "sport": "NBA",
+    "kickoff": "2026-12-15T23:10:00-05:00",
+    "away": {
+     "name": "Denver",
+     "abbr": "DEN",
+     "record": ""
+    },
+    "home": {
+     "name": "Portland",
+     "abbr": "POR",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "N-1215-bade13-moneyline",
+      "gameId": "N-1215-bade13",
+      "kind": "moneyline",
+      "featured": "away",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": -129,
+        "home": 109
+       },
+       "FD": {
+        "away": -120,
+        "home": 102
+       },
+       "MGM": {
+        "away": -130,
+        "home": 110
+       }
+      },
+      "pin": {
+       "away": -127,
+       "home": 115
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-15T22:37:39-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": -128,
+     "home": 118
+    },
+    "prices": {
+     "DK": {
+      "away": -125,
+      "home": 106
+     },
+     "FD": {
+      "away": -126,
+      "home": 108
+     },
+     "MGM": {
+      "away": -125,
+      "home": 105
+     }
+    }
+   }
   }
  ]
 }
