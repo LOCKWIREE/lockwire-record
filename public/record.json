@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-16T11:37:37-05:00",
+ "updated": "2026-12-16T19:07:31-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -1497,7 +1497,83 @@
   },
   {
    "hash": "d384c45fe3349310cc8e7c8e4a981431f8f6dcd4f1b3c273026588bfe175eca0",
-   "ts": "2026-12-16T11:37:39-05:00"
+   "ts": "2026-12-16T11:37:39-05:00",
+   "nonce": "db7f6f1af795a5c9c52f474c7ad06109",
+   "price": -215,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "C-1216-df6330-moneyline",
+     "price": -215,
+     "side": "home"
+    }
+   ],
+   "game": {
+    "id": "C-1216-df6330",
+    "wire": "C-1216-df6330",
+    "eventId": "df63309ea54cf8e0f51684e047c10eab",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-16T19:00:00-05:00",
+    "away": {
+     "name": "Oakland",
+     "abbr": "OAKL",
+     "record": ""
+    },
+    "home": {
+     "name": "Toledo",
+     "abbr": "TOLE",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1216-df6330-moneyline",
+      "gameId": "C-1216-df6330",
+      "kind": "moneyline",
+      "featured": "home",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": 195,
+        "home": -239
+       },
+       "FD": {
+        "away": 176,
+        "home": -215
+       },
+       "MGM": {
+        "away": 195,
+        "home": -235
+       }
+      },
+      "pin": {
+       "away": 205,
+       "home": -245
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-16T18:37:30-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": 190,
+     "home": -227
+    },
+    "prices": {
+     "DK": {
+      "away": 201,
+      "home": -247
+     },
+     "FD": {
+      "away": 188,
+      "home": -225
+     },
+     "MGM": {
+      "away": 195,
+      "home": -235
+     }
+    }
+   }
   }
  ]
 }
