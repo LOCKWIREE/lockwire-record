@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-18T11:37:33-05:00",
+ "updated": "2026-12-18T16:37:32-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -1581,7 +1581,83 @@
   },
   {
    "hash": "d0653b1f8a2e1a7f1dc2b417150dd07a61303e2eb0bf1a1e5a0ec6f211db5c59",
-   "ts": "2026-12-18T11:37:34-05:00"
+   "ts": "2026-12-18T11:37:34-05:00",
+   "nonce": "a42c395255f99d998081855cf8afb794",
+   "price": -188,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "C-1218-bd2c2f-moneyline",
+     "price": -188,
+     "side": "home"
+    }
+   ],
+   "game": {
+    "id": "C-1218-bd2c2f",
+    "wire": "C-1218-bd2c2f",
+    "eventId": "bd2c2fc8f3afd733d469c089f4ef6dec",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-18T16:30:00-05:00",
+    "away": {
+     "name": "Colorado St.",
+     "abbr": "CSU",
+     "record": ""
+    },
+    "home": {
+     "name": "Nevada",
+     "abbr": "NEVA",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1218-bd2c2f-moneyline",
+      "gameId": "C-1218-bd2c2f",
+      "kind": "moneyline",
+      "featured": "home",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": 173,
+        "home": -211
+       },
+       "FD": {
+        "away": 155,
+        "home": -188
+       },
+       "MGM": {
+        "away": 170,
+        "home": -210
+       }
+      },
+      "pin": {
+       "away": 178,
+       "home": -211
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-18T16:07:31-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": 174,
+     "home": -206
+    },
+    "prices": {
+     "DK": {
+      "away": 168,
+      "home": -205
+     },
+     "FD": {
+      "away": 172,
+      "home": -210
+     },
+     "MGM": {
+      "away": 170,
+      "home": -210
+     }
+    }
+   }
   },
   {
    "hash": "1f3ed3146907dea8999c3fe45d2711713bf3910cd6e07bc665c63f1573b74021",
