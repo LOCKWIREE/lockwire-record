@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-19T11:37:29-05:00",
+ "updated": "2026-12-19T14:07:30-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -2109,7 +2109,83 @@
   },
   {
    "hash": "5b63c3327c7a787909555d813d120d0c3cf2c12c89ae28467575129795d9f03e",
-   "ts": "2026-12-19T11:37:30-05:00"
+   "ts": "2026-12-19T11:37:30-05:00",
+   "nonce": "ba7bee8d4877d2e9291e3c712baf9cfe",
+   "price": 169,
+   "legs": [
+    {
+     "book": "DK",
+     "market": "C-1219-71c8e6-moneyline",
+     "price": 169,
+     "side": "home"
+    }
+   ],
+   "game": {
+    "id": "C-1219-71c8e6",
+    "wire": "C-1219-71c8e6",
+    "eventId": "71c8e6a6e7177fc39fc883ecf931907c",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-19T14:00:00-05:00",
+    "away": {
+     "name": "Presbyterian",
+     "abbr": "PRES",
+     "record": ""
+    },
+    "home": {
+     "name": "Navy",
+     "abbr": "NAVY",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1219-71c8e6-moneyline",
+      "gameId": "C-1219-71c8e6",
+      "kind": "moneyline",
+      "featured": "home",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": -206,
+        "home": 169
+       },
+       "FD": {
+        "away": -188,
+        "home": 155
+       },
+       "MGM": {
+        "away": -190,
+        "home": 155
+       }
+      },
+      "pin": {
+       "away": -179,
+       "home": 152
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-19T13:37:32-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": -181,
+     "home": 154
+    },
+    "prices": {
+     "DK": {
+      "away": -195,
+      "home": 161
+     },
+     "FD": {
+      "away": -188,
+      "home": 155
+     },
+     "MGM": {
+      "away": -190,
+      "home": 155
+     }
+    }
+   }
   },
   {
    "hash": "a7a580e5521130f32e937f488dfa3ecde7ba5a26e9dee03ea17a550c554a5cbc",
