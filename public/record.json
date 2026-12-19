@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-19T16:07:33-05:00",
+ "updated": "2026-12-19T17:07:31-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -2269,7 +2269,83 @@
   },
   {
    "hash": "034d5a375840717402ec56d78f5fa208f270246d13743f30cfc0c4f6c02bf05d",
-   "ts": "2026-12-19T11:37:30-05:00"
+   "ts": "2026-12-19T11:37:30-05:00",
+   "nonce": "3d5556f3da1c4b799b8d6f5b5613f6d5",
+   "price": 550,
+   "legs": [
+    {
+     "book": "DK",
+     "market": "W-1219-171aba-moneyline",
+     "price": 550,
+     "side": "home"
+    }
+   ],
+   "game": {
+    "id": "W-1219-171aba",
+    "wire": "W-1219-171aba",
+    "eventId": "171aba127aaad3dcbe32a02fc194eb32",
+    "sport": "NFL",
+    "kickoff": "2026-12-19T17:00:00-05:00",
+    "away": {
+     "name": "Seattle",
+     "abbr": "SEA",
+     "record": ""
+    },
+    "home": {
+     "name": "Philadelphia",
+     "abbr": "PHI",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "W-1219-171aba-moneyline",
+      "gameId": "W-1219-171aba",
+      "kind": "moneyline",
+      "featured": "home",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": -780,
+        "home": 550
+       },
+       "FD": {
+        "away": -770,
+        "home": 540
+       },
+       "MGM": {
+        "away": -700,
+        "home": 525
+       }
+      },
+      "pin": {
+       "away": -568,
+       "home": 451
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-19T16:37:37-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": -500,
+     "home": 405
+    },
+    "prices": {
+     "DK": {
+      "away": -720,
+      "home": 517
+     },
+     "FD": {
+      "away": -800,
+      "home": 560
+     },
+     "MGM": {
+      "away": -650,
+      "home": 500
+     }
+    }
+   }
   },
   {
    "hash": "f30745c7de2e638b8e93fe4560e5032a5054f29cd674e7b6e78ae14033674b77",
