@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-18T16:37:32-05:00",
+ "updated": "2026-12-18T19:37:32-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -1661,15 +1661,207 @@
   },
   {
    "hash": "1f3ed3146907dea8999c3fe45d2711713bf3910cd6e07bc665c63f1573b74021",
-   "ts": "2026-12-18T11:37:34-05:00"
+   "ts": "2026-12-18T11:37:34-05:00",
+   "nonce": "bbfd9d43b19bc1c2dade143b62bad748",
+   "price": -105,
+   "legs": [
+    {
+     "book": "MGM",
+     "market": "H-1218-1c5516-total@6",
+     "price": -105,
+     "side": "under"
+    }
+   ],
+   "game": {
+    "id": "H-1218-1c5516",
+    "wire": "H-1218-1c5516",
+    "eventId": "1c55164f2393b8fafa0c786b7a6065c6",
+    "sport": "NHL",
+    "kickoff": "2026-12-18T19:10:00-05:00",
+    "away": {
+     "name": "Detroit",
+     "abbr": "DET",
+     "record": ""
+    },
+    "home": {
+     "name": "Philadelphia",
+     "abbr": "PHI",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "H-1218-1c5516-total@6",
+      "gameId": "H-1218-1c5516",
+      "kind": "total",
+      "line": 6.0,
+      "featured": "under",
+      "ref": "PIN",
+      "prices": {
+       "MGM": {
+        "over": -115,
+        "under": -105
+       }
+      },
+      "pin": {
+       "over": 100,
+       "under": -112
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-18T18:37:35-05:00",
+    "ref": "PIN",
+    "pin": {
+     "over": 100,
+     "under": -112
+    },
+    "prices": {
+     "MGM": {
+      "over": -105,
+      "under": -115
+     }
+    }
+   }
   },
   {
    "hash": "100982d85e2eee0e3e52feb21c8e35d44250477d371078c2f9c24409925c32a0",
-   "ts": "2026-12-18T11:37:34-05:00"
+   "ts": "2026-12-18T11:37:34-05:00",
+   "nonce": "1ab2006f92bfe31315b0576aec2738d6",
+   "price": 450,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "N-1218-337a08-moneyline",
+     "price": 450,
+     "side": "away"
+    }
+   ],
+   "game": {
+    "id": "N-1218-337a08",
+    "wire": "N-1218-337a08",
+    "eventId": "337a082604acb078e9485c194fca3c0f",
+    "sport": "NBA",
+    "kickoff": "2026-12-18T19:10:00-05:00",
+    "away": {
+     "name": "L.A. Clippers",
+     "abbr": "LAC",
+     "record": ""
+    },
+    "home": {
+     "name": "Miami",
+     "abbr": "MIA",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "N-1218-337a08-moneyline",
+      "gameId": "N-1218-337a08",
+      "kind": "moneyline",
+      "featured": "away",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": 394,
+        "home": -519
+       },
+       "FD": {
+        "away": 450,
+        "home": -600
+       },
+       "MGM": {
+        "away": 400,
+        "home": -525
+       }
+      },
+      "pin": {
+       "away": 391,
+       "home": -482
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-18T18:37:35-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": 331,
+     "home": -382
+    },
+    "prices": {
+     "DK": {
+      "away": 319,
+      "home": -406
+     },
+     "FD": {
+      "away": 320,
+      "home": -405
+     },
+     "MGM": {
+      "away": 310,
+      "home": -400
+     }
+    }
+   }
   },
   {
    "hash": "64c27480d8e87622d695136d34139e2ce3ad89e2b119151659bada3a7969b9d3",
-   "ts": "2026-12-18T11:37:34-05:00"
+   "ts": "2026-12-18T11:37:34-05:00",
+   "nonce": "9d2f58f1aebda258905e50a16c4118b0",
+   "price": -105,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "C-1218-ce4af1-total@147.5",
+     "price": -105,
+     "side": "under"
+    }
+   ],
+   "game": {
+    "id": "C-1218-ce4af1",
+    "wire": "C-1218-ce4af1",
+    "eventId": "ce4af1377e396e92bb69d3c31baa17e4",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-18T19:30:00-05:00",
+    "away": {
+     "name": "South Carolina St.",
+     "abbr": "SCSU",
+     "record": ""
+    },
+    "home": {
+     "name": "Wichita St.",
+     "abbr": "WSU",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1218-ce4af1-total@147.5",
+      "gameId": "C-1218-ce4af1",
+      "kind": "total",
+      "line": 147.5,
+      "featured": "under",
+      "ref": "PIN",
+      "prices": {
+       "FD": {
+        "over": -115,
+        "under": -105
+       },
+       "MGM": {
+        "over": -105,
+        "under": -115
+       }
+      },
+      "pin": {
+       "over": -103,
+       "under": -118
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-18T19:07:33-05:00",
+    "missing": "line"
+   }
   },
   {
    "hash": "e6de74387402fbf6221375ba126b3e8c11dbb9cafca9301b5500e02893cfc15c",
