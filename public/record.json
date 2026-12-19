@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-19T14:07:30-05:00",
+ "updated": "2026-12-19T16:07:33-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -2189,7 +2189,83 @@
   },
   {
    "hash": "a7a580e5521130f32e937f488dfa3ecde7ba5a26e9dee03ea17a550c554a5cbc",
-   "ts": "2026-12-19T11:37:30-05:00"
+   "ts": "2026-12-19T11:37:30-05:00",
+   "nonce": "c7455b57d1100f3bfa647f29dea25950",
+   "price": -350,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "C-1219-647016-moneyline",
+     "price": -350,
+     "side": "home"
+    }
+   ],
+   "game": {
+    "id": "C-1219-647016",
+    "wire": "C-1219-647016",
+    "eventId": "647016b9bbd87944f4270697055628ba",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-19T16:00:00-05:00",
+    "away": {
+     "name": "Albany",
+     "abbr": "ALBA",
+     "record": ""
+    },
+    "home": {
+     "name": "Drexel",
+     "abbr": "DREX",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1219-647016-moneyline",
+      "gameId": "C-1219-647016",
+      "kind": "moneyline",
+      "featured": "home",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": 323,
+        "home": -410
+       },
+       "FD": {
+        "away": 280,
+        "home": -350
+       },
+       "MGM": {
+        "away": 320,
+        "home": -425
+       }
+      },
+      "pin": {
+       "away": 338,
+       "home": -427
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-19T15:37:30-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": 323,
+     "home": -406
+    },
+    "prices": {
+     "DK": {
+      "away": 323,
+      "home": -410
+     },
+     "FD": {
+      "away": 280,
+      "home": -360
+     },
+     "MGM": {
+      "away": 300,
+      "home": -400
+     }
+    }
+   }
   },
   {
    "hash": "034d5a375840717402ec56d78f5fa208f270246d13743f30cfc0c4f6c02bf05d",
