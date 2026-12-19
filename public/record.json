@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-18T20:37:33-05:00",
+ "updated": "2026-12-18T23:07:30-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -2018,7 +2018,66 @@
   },
   {
    "hash": "e5714b3a4d54355ad2a616a0e7784cddd642fd64b017da0ca65a3c215c4cb066",
-   "ts": "2026-12-18T11:37:34-05:00"
+   "ts": "2026-12-18T11:37:34-05:00",
+   "nonce": "caaeed2c289ecd887a0cf8438b3f195a",
+   "price": -108,
+   "legs": [
+    {
+     "book": "DK",
+     "market": "C-1218-f485ce-total@144.5",
+     "price": -108,
+     "side": "under"
+    }
+   ],
+   "game": {
+    "id": "C-1218-f485ce",
+    "wire": "C-1218-f485ce",
+    "eventId": "f485ce5b5b3e6151975ba1e73049cfa4",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-18T23:00:00-05:00",
+    "away": {
+     "name": "Southern",
+     "abbr": "SOUT",
+     "record": ""
+    },
+    "home": {
+     "name": "Pacific",
+     "abbr": "PACI",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1218-f485ce-total@144.5",
+      "gameId": "C-1218-f485ce",
+      "kind": "total",
+      "line": 144.5,
+      "featured": "under",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "over": -112,
+        "under": -108
+       },
+       "FD": {
+        "over": -110,
+        "under": -110
+       },
+       "MGM": {
+        "over": -105,
+        "under": -115
+       }
+      },
+      "pin": {
+       "over": -101,
+       "under": -120
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-18T22:37:31-05:00",
+    "missing": "line"
+   }
   }
  ]
 }
