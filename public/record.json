@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-18T19:37:32-05:00",
+ "updated": "2026-12-18T20:37:33-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -1865,11 +1865,156 @@
   },
   {
    "hash": "e6de74387402fbf6221375ba126b3e8c11dbb9cafca9301b5500e02893cfc15c",
-   "ts": "2026-12-18T11:37:34-05:00"
+   "ts": "2026-12-18T11:37:34-05:00",
+   "nonce": "7927de44e6b27264114e5718cbc6e0f9",
+   "price": 220,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "N-1218-d63560-moneyline",
+     "price": 220,
+     "side": "home"
+    }
+   ],
+   "game": {
+    "id": "N-1218-d63560",
+    "wire": "N-1218-d63560",
+    "eventId": "d635602acc416b9ef25bd0c0fa032440",
+    "sport": "NBA",
+    "kickoff": "2026-12-18T20:10:00-05:00",
+    "away": {
+     "name": "Phoenix",
+     "abbr": "PHX",
+     "record": ""
+    },
+    "home": {
+     "name": "Milwaukee",
+     "abbr": "MIL",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "N-1218-d63560-moneyline",
+      "gameId": "N-1218-d63560",
+      "kind": "moneyline",
+      "featured": "home",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": -238,
+        "home": 196
+       },
+       "FD": {
+        "away": -270,
+        "home": 220
+       },
+       "MGM": {
+        "away": -250,
+        "home": 200
+       }
+      },
+      "pin": {
+       "away": -234,
+       "home": 200
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-18T19:37:32-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": -254,
+     "home": 221
+    },
+    "prices": {
+     "DK": {
+      "away": -270,
+      "home": 221
+     },
+     "FD": {
+      "away": -290,
+      "home": 235
+     },
+     "MGM": {
+      "away": -275,
+      "home": 225
+     }
+    }
+   }
   },
   {
    "hash": "5056df05b3380ead10e3772be1adba921042ee270e82c69276d3f473e282fdc2",
-   "ts": "2026-12-18T11:37:34-05:00"
+   "ts": "2026-12-18T11:37:34-05:00",
+   "nonce": "a1169c787e9ff635ccd322275538d6fd",
+   "price": -105,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "C-1218-3fdcee-total@157.5",
+     "price": -105,
+     "side": "under"
+    }
+   ],
+   "game": {
+    "id": "C-1218-3fdcee",
+    "wire": "C-1218-3fdcee",
+    "eventId": "3fdceeb92fa970c7306e08a5f73d73a7",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-18T20:30:00-05:00",
+    "away": {
+     "name": "Alabama St.",
+     "abbr": "ASU",
+     "record": ""
+    },
+    "home": {
+     "name": "Air Force",
+     "abbr": "AF",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1218-3fdcee-total@157.5",
+      "gameId": "C-1218-3fdcee",
+      "kind": "total",
+      "line": 157.5,
+      "featured": "under",
+      "ref": "PIN",
+      "prices": {
+       "FD": {
+        "over": -115,
+        "under": -105
+       },
+       "MGM": {
+        "over": -105,
+        "under": -115
+       }
+      },
+      "pin": {
+       "over": -103,
+       "under": -117
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-18T20:07:31-05:00",
+    "ref": "PIN",
+    "pin": {
+     "over": -110,
+     "under": -110
+    },
+    "prices": {
+     "DK": {
+      "over": -110,
+      "under": -110
+     },
+     "MGM": {
+      "over": -110,
+      "under": -110
+     }
+    }
+   }
   },
   {
    "hash": "e5714b3a4d54355ad2a616a0e7784cddd642fd64b017da0ca65a3c215c4cb066",
