@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-20T11:37:30-05:00",
+ "updated": "2026-12-20T16:07:37-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -2596,7 +2596,83 @@
   },
   {
    "hash": "0c8609a1992550247accba2a05a02a7c4b7cf0f3b7022aa012bf03bb1011801e",
-   "ts": "2026-12-20T11:37:31-05:00"
+   "ts": "2026-12-20T11:37:31-05:00",
+   "nonce": "d85b4931aef6bbe1dffff695a85ff962",
+   "price": 194,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "W-1220-d8cd12-moneyline",
+     "price": 194,
+     "side": "home"
+    }
+   ],
+   "game": {
+    "id": "W-1220-d8cd12",
+    "wire": "W-1220-d8cd12",
+    "eventId": "d8cd12e7684fa2aa39f5b188ef6e62e0",
+    "sport": "NFL",
+    "kickoff": "2026-12-20T16:05:00-05:00",
+    "away": {
+     "name": "N.Y. Jets",
+     "abbr": "NYJ",
+     "record": ""
+    },
+    "home": {
+     "name": "Arizona",
+     "abbr": "ARI",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "W-1220-d8cd12-moneyline",
+      "gameId": "W-1220-d8cd12",
+      "kind": "moneyline",
+      "featured": "home",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": -219,
+        "home": 183
+       },
+       "FD": {
+        "away": -240,
+        "home": 194
+       },
+       "MGM": {
+        "away": -220,
+        "home": 180
+       }
+      },
+      "pin": {
+       "away": -201,
+       "home": 179
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-20T15:37:31-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": -201,
+     "home": 179
+    },
+    "prices": {
+     "DK": {
+      "away": -220,
+      "home": 183
+     },
+     "FD": {
+      "away": -225,
+      "home": 188
+     },
+     "MGM": {
+      "away": -220,
+      "home": 180
+     }
+    }
+   }
   },
   {
    "hash": "d7627b0367bb39a60b72cc39fb9ba22a209729d00b015e5819cfd10db29ad662",
