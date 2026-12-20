@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-19T19:37:30-05:00",
+ "updated": "2026-12-19T20:37:31-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -2492,7 +2492,83 @@
   },
   {
    "hash": "5cc0c51bde39140a02bd605ed9e8710cbcc6cfe0d79cffb912d8cf4b196a91a5",
-   "ts": "2026-12-19T11:37:30-05:00"
+   "ts": "2026-12-19T11:37:30-05:00",
+   "nonce": "52fbf21503a5824c833b8458b30fdb21",
+   "price": 210,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "N-1219-eda6e3-moneyline",
+     "price": 210,
+     "side": "away"
+    }
+   ],
+   "game": {
+    "id": "N-1219-eda6e3",
+    "wire": "N-1219-eda6e3",
+    "eventId": "eda6e3b9d9b1bbf5672382761b9196bf",
+    "sport": "NBA",
+    "kickoff": "2026-12-19T20:10:00-05:00",
+    "away": {
+     "name": "Chicago",
+     "abbr": "CHI",
+     "record": ""
+    },
+    "home": {
+     "name": "Dallas",
+     "abbr": "DAL",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "N-1219-eda6e3-moneyline",
+      "gameId": "N-1219-eda6e3",
+      "kind": "moneyline",
+      "featured": "away",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": 190,
+        "home": -229
+       },
+       "FD": {
+        "away": 210,
+        "home": -255
+       },
+       "MGM": {
+        "away": 190,
+        "home": -235
+       }
+      },
+      "pin": {
+       "away": 192,
+       "home": -218
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-19T19:37:30-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": 179,
+     "home": -197
+    },
+    "prices": {
+     "DK": {
+      "away": 171,
+      "home": -205
+     },
+     "FD": {
+      "away": 168,
+      "home": -200
+     },
+     "MGM": {
+      "away": 165,
+      "home": -210
+     }
+    }
+   }
   }
  ]
 }
