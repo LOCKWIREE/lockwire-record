@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-19T17:07:31-05:00",
+ "updated": "2026-12-19T19:07:38-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -2349,7 +2349,83 @@
   },
   {
    "hash": "f30745c7de2e638b8e93fe4560e5032a5054f29cd674e7b6e78ae14033674b77",
-   "ts": "2026-12-19T11:37:30-05:00"
+   "ts": "2026-12-19T11:37:30-05:00",
+   "nonce": "18be3d25a327eefc0dae1cc2e52a64cd",
+   "price": -188,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "C-1219-f2b178-moneyline",
+     "price": -188,
+     "side": "home"
+    }
+   ],
+   "game": {
+    "id": "C-1219-f2b178",
+    "wire": "C-1219-f2b178",
+    "eventId": "f2b1785fd856b66d8bff2c9364f218e8",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-19T19:00:00-05:00",
+    "away": {
+     "name": "Sam Houston St.",
+     "abbr": "SHSU",
+     "record": ""
+    },
+    "home": {
+     "name": "Utah",
+     "abbr": "UTAH",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1219-f2b178-moneyline",
+      "gameId": "C-1219-f2b178",
+      "kind": "moneyline",
+      "featured": "home",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": 179,
+        "home": -218
+       },
+       "FD": {
+        "away": 158,
+        "home": -188
+       },
+       "MGM": {
+        "away": 170,
+        "home": -210
+       }
+      },
+      "pin": {
+       "away": 182,
+       "home": -216
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-19T18:37:29-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": 192,
+     "home": -229
+    },
+    "prices": {
+     "DK": {
+      "away": 179,
+      "home": -218
+     },
+     "FD": {
+      "away": 176,
+      "home": -215
+     },
+     "MGM": {
+      "away": 180,
+      "home": -220
+     }
+    }
+   }
   },
   {
    "hash": "9480f0ab326651276d8f9416d130a107f942739c79324d2659a5008f69484c36",
