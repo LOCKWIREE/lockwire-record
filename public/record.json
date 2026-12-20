@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-19T19:07:38-05:00",
+ "updated": "2026-12-19T19:37:30-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -2429,7 +2429,66 @@
   },
   {
    "hash": "9480f0ab326651276d8f9416d130a107f942739c79324d2659a5008f69484c36",
-   "ts": "2026-12-19T11:37:30-05:00"
+   "ts": "2026-12-19T11:37:30-05:00",
+   "nonce": "b1d1211070cf0c0bc58ecdeb29e54483",
+   "price": -107,
+   "legs": [
+    {
+     "book": "DK",
+     "market": "N-1219-eb144f-total@216.5",
+     "price": -107,
+     "side": "under"
+    }
+   ],
+   "game": {
+    "id": "N-1219-eb144f",
+    "wire": "N-1219-eb144f",
+    "eventId": "eb144fd68b70fe42e639abfb73c195cd",
+    "sport": "NBA",
+    "kickoff": "2026-12-19T19:10:00-05:00",
+    "away": {
+     "name": "Orlando",
+     "abbr": "ORL",
+     "record": ""
+    },
+    "home": {
+     "name": "Atlanta",
+     "abbr": "ATL",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "N-1219-eb144f-total@216.5",
+      "gameId": "N-1219-eb144f",
+      "kind": "total",
+      "line": 216.5,
+      "featured": "under",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "over": -113,
+        "under": -107
+       },
+       "FD": {
+        "over": -108,
+        "under": -112
+       },
+       "MGM": {
+        "over": -105,
+        "under": -112
+       }
+      },
+      "pin": {
+       "over": 101,
+       "under": -114
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-19T18:37:29-05:00",
+    "missing": "line"
+   }
   },
   {
    "hash": "5cc0c51bde39140a02bd605ed9e8710cbcc6cfe0d79cffb912d8cf4b196a91a5",
