@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-21T11:37:31-05:00",
+ "updated": "2026-12-21T12:07:32-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -2848,7 +2848,65 @@
   },
   {
    "hash": "c442c8338f4f688fd416c1fc56fb11af3f54be69eb014c78a390dcd10034a703",
-   "ts": "2026-12-21T11:37:32-05:00"
+   "ts": "2026-12-21T11:37:32-05:00",
+   "nonce": "9a83e6322eef5b08a9f956c91ab7e439",
+   "price": 123,
+   "legs": [
+    {
+     "book": "DK",
+     "market": "C-1221-fda9e6-moneyline",
+     "price": 123,
+     "side": "away"
+    }
+   ],
+   "game": {
+    "id": "C-1221-fda9e6",
+    "wire": "C-1221-fda9e6",
+    "eventId": "fda9e69560253698754f691f96731520",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-21T12:00:00-05:00",
+    "away": {
+     "name": "New Orleans",
+     "abbr": "NO",
+     "record": ""
+    },
+    "home": {
+     "name": "Incarnate Word",
+     "abbr": "IW",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1221-fda9e6-moneyline",
+      "gameId": "C-1221-fda9e6",
+      "kind": "moneyline",
+      "featured": "away",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": 123,
+        "home": -149
+       },
+       "FD": {
+        "away": 102,
+        "home": -122
+       },
+       "MGM": {
+        "away": 115,
+        "home": -140
+       }
+      },
+      "pin": {
+       "away": 113,
+       "home": -132
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-21T12:07:32-05:00",
+    "missing": "missed"
+   }
   },
   {
    "hash": "662a821ceee24e2986e12c871bb26275dc3bce70bbd75628c891d87251b2fdaf",
