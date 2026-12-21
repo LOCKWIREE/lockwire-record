@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-20T16:07:37-05:00",
+ "updated": "2026-12-20T20:37:35-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -2676,11 +2676,163 @@
   },
   {
    "hash": "d7627b0367bb39a60b72cc39fb9ba22a209729d00b015e5819cfd10db29ad662",
-   "ts": "2026-12-20T11:37:31-05:00"
+   "ts": "2026-12-20T11:37:31-05:00",
+   "nonce": "b70ecdb9ae9233d6e5bc141fd1eefda2",
+   "price": 295,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "N-1220-e58faf-moneyline",
+     "price": 295,
+     "side": "away"
+    }
+   ],
+   "game": {
+    "id": "N-1220-e58faf",
+    "wire": "N-1220-e58faf",
+    "eventId": "e58faf763286daa4529f08c169a0f70a",
+    "sport": "NBA",
+    "kickoff": "2026-12-20T20:10:00-05:00",
+    "away": {
+     "name": "Detroit",
+     "abbr": "DET",
+     "record": ""
+    },
+    "home": {
+     "name": "Boston",
+     "abbr": "BOS",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "N-1220-e58faf-moneyline",
+      "gameId": "N-1220-e58faf",
+      "kind": "moneyline",
+      "featured": "away",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": 261,
+        "home": -323
+       },
+       "FD": {
+        "away": 295,
+        "home": -370
+       },
+       "MGM": {
+        "away": 260,
+        "home": -325
+       }
+      },
+      "pin": {
+       "away": 257,
+       "home": -309
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-20T19:37:32-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": 283,
+     "home": -332
+    },
+    "prices": {
+     "DK": {
+      "away": 262,
+      "home": -325
+     },
+     "FD": {
+      "away": 300,
+      "home": -375
+     },
+     "MGM": {
+      "away": 280,
+      "home": -350
+     }
+    }
+   }
   },
   {
    "hash": "51a087dcd5538e4db6cb1837ed46dc671a18799729df388db675817121c6f466",
-   "ts": "2026-12-20T11:37:31-05:00"
+   "ts": "2026-12-20T11:37:31-05:00",
+   "nonce": "b810a9e0be70adff6a245d257732855b",
+   "price": -275,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "C-1220-66dfd0-moneyline",
+     "price": -275,
+     "side": "away"
+    }
+   ],
+   "game": {
+    "id": "C-1220-66dfd0",
+    "wire": "C-1220-66dfd0",
+    "eventId": "66dfd08f50f45ef0490f9f72be0697e9",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-20T20:30:00-05:00",
+    "away": {
+     "name": "Nevada",
+     "abbr": "NEVA",
+     "record": ""
+    },
+    "home": {
+     "name": "Loyola (Chi)",
+     "abbr": "LOYO",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1220-66dfd0-moneyline",
+      "gameId": "C-1220-66dfd0",
+      "kind": "moneyline",
+      "featured": "away",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": -309,
+        "home": 248
+       },
+       "FD": {
+        "away": -275,
+        "home": 225
+       },
+       "MGM": {
+        "away": -300,
+        "home": 240
+       }
+      },
+      "pin": {
+       "away": -333,
+       "home": 271
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-20T20:07:31-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": -304,
+     "home": 250
+    },
+    "prices": {
+     "DK": {
+      "away": -309,
+      "home": 248
+     },
+     "FD": {
+      "away": -275,
+      "home": 220
+     },
+     "MGM": {
+      "away": -300,
+      "home": 240
+     }
+    }
+   }
   }
  ]
 }
