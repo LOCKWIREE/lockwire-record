@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-21T12:07:32-05:00",
+ "updated": "2026-12-21T15:07:33-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -2910,7 +2910,83 @@
   },
   {
    "hash": "662a821ceee24e2986e12c871bb26275dc3bce70bbd75628c891d87251b2fdaf",
-   "ts": "2026-12-21T11:37:32-05:00"
+   "ts": "2026-12-21T11:37:32-05:00",
+   "nonce": "c840df3a141002ee5c8ab607ecbc6666",
+   "price": -160,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "C-1221-3e48f8-moneyline",
+     "price": -160,
+     "side": "home"
+    }
+   ],
+   "game": {
+    "id": "C-1221-3e48f8",
+    "wire": "C-1221-3e48f8",
+    "eventId": "3e48f84f17c0d6adc0a35983b132050d",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-21T15:00:00-05:00",
+    "away": {
+     "name": "SIU-Edwardsville",
+     "abbr": "SE",
+     "record": ""
+    },
+    "home": {
+     "name": "UMKC",
+     "abbr": "UMKC",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1221-3e48f8-moneyline",
+      "gameId": "C-1221-3e48f8",
+      "kind": "moneyline",
+      "featured": "home",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": 148,
+        "home": -179
+       },
+       "FD": {
+        "away": 134,
+        "home": -160
+       },
+       "MGM": {
+        "away": 145,
+        "home": -175
+       }
+      },
+      "pin": {
+       "away": 155,
+       "home": -182
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-21T14:37:32-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": 138,
+     "home": -162
+    },
+    "prices": {
+     "DK": {
+      "away": 145,
+      "home": -176
+     },
+     "FD": {
+      "away": 128,
+      "home": -152
+     },
+     "MGM": {
+      "away": 140,
+      "home": -170
+     }
+    }
+   }
   },
   {
    "hash": "0343d321de5645129c5b4504cb8201a71520513a071f025bbc87bccfcbb835cd",
