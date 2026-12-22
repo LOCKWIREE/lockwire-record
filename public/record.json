@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-21T15:07:33-05:00",
+ "updated": "2026-12-21T19:07:39-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -2990,7 +2990,66 @@
   },
   {
    "hash": "0343d321de5645129c5b4504cb8201a71520513a071f025bbc87bccfcbb835cd",
-   "ts": "2026-12-21T11:37:32-05:00"
+   "ts": "2026-12-21T11:37:32-05:00",
+   "nonce": "65337de1b29df4ba1fe0047eb2be9f72",
+   "price": -102,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "C-1221-6797ca-spread@-30.5",
+     "price": -102,
+     "side": "away"
+    }
+   ],
+   "game": {
+    "id": "C-1221-6797ca",
+    "wire": "C-1221-6797ca",
+    "eventId": "6797caf6d15f169ea61a5dcc10a1f652",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-21T19:00:00-05:00",
+    "away": {
+     "name": "Loyola (MD)",
+     "abbr": "LOYO",
+     "record": ""
+    },
+    "home": {
+     "name": "High Point",
+     "abbr": "HP",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1221-6797ca-spread@-30.5",
+      "gameId": "C-1221-6797ca",
+      "kind": "spread",
+      "line": -30.5,
+      "featured": "away",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": -109,
+        "home": -111
+       },
+       "FD": {
+        "away": -102,
+        "home": -120
+       },
+       "MGM": {
+        "away": -110,
+        "home": -110
+       }
+      },
+      "pin": {
+       "away": -112,
+       "home": -104
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-21T18:37:31-05:00",
+    "missing": "line"
+   }
   }
  ]
 }
