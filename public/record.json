@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-22T12:07:31-05:00",
+ "updated": "2026-12-22T17:07:38-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -3120,7 +3120,83 @@
   },
   {
    "hash": "29e159393b6aeef9242b63fc52508496d052f8cdef5c947e39206efdbe8eb79f",
-   "ts": "2026-12-22T11:37:33-05:00"
+   "ts": "2026-12-22T11:37:33-05:00",
+   "nonce": "262ab1b61a9b33928fb1da4cfa8ec3eb",
+   "price": -113,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "C-1222-ca97b9-moneyline",
+     "price": -113,
+     "side": "home"
+    }
+   ],
+   "game": {
+    "id": "C-1222-ca97b9",
+    "wire": "C-1222-ca97b9",
+    "eventId": "ca97b91b0ba800ce4e69cab3c4d9becc",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-22T17:00:00-05:00",
+    "away": {
+     "name": "Portland",
+     "abbr": "PORT",
+     "record": ""
+    },
+    "home": {
+     "name": "Long Beach St.",
+     "abbr": "LBSU",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1222-ca97b9-moneyline",
+      "gameId": "C-1222-ca97b9",
+      "kind": "moneyline",
+      "featured": "home",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": 104,
+        "home": -125
+       },
+       "FD": {
+        "away": -106,
+        "home": -113
+       },
+       "MGM": {
+        "away": 100,
+        "home": -120
+       }
+      },
+      "pin": {
+       "away": 109,
+       "home": -127
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-22T16:37:31-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": 103,
+     "home": -120
+    },
+    "prices": {
+     "DK": {
+      "away": 100,
+      "home": -120
+     },
+     "FD": {
+      "away": -104,
+      "home": -115
+     },
+     "MGM": {
+      "away": -102,
+      "home": -118
+     }
+    }
+   }
   },
   {
    "hash": "95310892360287808e3c764d3daa259cb42973d6a8708a3b2d7beca7433bad3f",
