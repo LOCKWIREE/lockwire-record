@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-22T11:37:31-05:00",
+ "updated": "2026-12-22T12:07:31-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -3065,7 +3065,58 @@
   },
   {
    "hash": "13a335b410d6b688f5c477868c7bc7e9477726bb435a260b0259ce796c6beac3",
-   "ts": "2026-12-22T11:37:33-05:00"
+   "ts": "2026-12-22T11:37:33-05:00",
+   "nonce": "13420fd7bcf40554a979d20b6dd7972e",
+   "price": -105,
+   "legs": [
+    {
+     "book": "DK",
+     "market": "C-1222-ea5bb0-total@153.5",
+     "price": -105,
+     "side": "under"
+    }
+   ],
+   "game": {
+    "id": "C-1222-ea5bb0",
+    "wire": "C-1222-ea5bb0",
+    "eventId": "ea5bb06dbb96e24fae3a2b222ebf511a",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-22T12:00:00-05:00",
+    "away": {
+     "name": "Western Kentucky",
+     "abbr": "WK",
+     "record": ""
+    },
+    "home": {
+     "name": "Tulane",
+     "abbr": "TULA",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1222-ea5bb0-total@153.5",
+      "gameId": "C-1222-ea5bb0",
+      "kind": "total",
+      "line": 153.5,
+      "featured": "under",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "over": -115,
+        "under": -105
+       }
+      },
+      "pin": {
+       "over": -103,
+       "under": -118
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-22T12:07:31-05:00",
+    "missing": "missed"
+   }
   },
   {
    "hash": "29e159393b6aeef9242b63fc52508496d052f8cdef5c947e39206efdbe8eb79f",
