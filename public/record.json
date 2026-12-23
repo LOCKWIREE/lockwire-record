@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-23T11:37:30-05:00",
+ "updated": "2026-12-23T15:37:30-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -3377,7 +3377,83 @@
   },
   {
    "hash": "83f26196979d60c03388069dc08a7badafc48aefc42148d75fb6cdf0cbcb0cc6",
-   "ts": "2026-12-23T11:37:31-05:00"
+   "ts": "2026-12-23T11:37:31-05:00",
+   "nonce": "c4f360a220a68e48944b4babb23b6b9e",
+   "price": -158,
+   "legs": [
+    {
+     "book": "DK",
+     "market": "C-1223-f90ab7-moneyline",
+     "price": -158,
+     "side": "home"
+    }
+   ],
+   "game": {
+    "id": "C-1223-f90ab7",
+    "wire": "C-1223-f90ab7",
+    "eventId": "f90ab791968432700ab792d579fad387",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-23T15:30:00-05:00",
+    "away": {
+     "name": "Boise State",
+     "abbr": "BSU",
+     "record": ""
+    },
+    "home": {
+     "name": "New Mexico",
+     "abbr": "NM",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1223-f90ab7-moneyline",
+      "gameId": "C-1223-f90ab7",
+      "kind": "moneyline",
+      "featured": "home",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": 130,
+        "home": -158
+       },
+       "FD": {
+        "away": 136,
+        "home": -166
+       },
+       "MGM": {
+        "away": 140,
+        "home": -170
+       }
+      },
+      "pin": {
+       "away": 150,
+       "home": -176
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-23T15:07:32-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": 130,
+     "home": -152
+    },
+    "prices": {
+     "DK": {
+      "away": 130,
+      "home": -158
+     },
+     "FD": {
+      "away": 130,
+      "home": -156
+     },
+     "MGM": {
+      "away": 135,
+      "home": -160
+     }
+    }
+   }
   },
   {
    "hash": "7abc74c48a6a79c9b43dd005a042cfe65453b057185966d5e331cce9bc06ab42",
