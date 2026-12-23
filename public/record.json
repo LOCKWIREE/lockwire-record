@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-22T17:07:38-05:00",
+ "updated": "2026-12-22T20:07:30-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -3200,7 +3200,84 @@
   },
   {
    "hash": "95310892360287808e3c764d3daa259cb42973d6a8708a3b2d7beca7433bad3f",
-   "ts": "2026-12-22T11:37:33-05:00"
+   "ts": "2026-12-22T11:37:33-05:00",
+   "nonce": "b40708b0e515a72e574edde5158e3c6e",
+   "price": -104,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "C-1222-ee2bb1-spread@-25.5",
+     "price": -104,
+     "side": "away"
+    }
+   ],
+   "game": {
+    "id": "C-1222-ee2bb1",
+    "wire": "C-1222-ee2bb1",
+    "eventId": "ee2bb1b5b2068ef9f81a2f5b3d4ef161",
+    "sport": "NCAAB",
+    "kickoff": "2026-12-22T20:00:00-05:00",
+    "away": {
+     "name": "Fort Wayne",
+     "abbr": "FW",
+     "record": ""
+    },
+    "home": {
+     "name": "Wisconsin",
+     "abbr": "WIS",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "C-1222-ee2bb1-spread@-25.5",
+      "gameId": "C-1222-ee2bb1",
+      "kind": "spread",
+      "line": -25.5,
+      "featured": "away",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": -113,
+        "home": -107
+       },
+       "FD": {
+        "away": -104,
+        "home": -118
+       },
+       "MGM": {
+        "away": -110,
+        "home": -110
+       }
+      },
+      "pin": {
+       "away": -114,
+       "home": -102
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-22T19:37:34-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": -105,
+     "home": -111
+    },
+    "prices": {
+     "DK": {
+      "away": -113,
+      "home": -107
+     },
+     "FD": {
+      "away": -110,
+      "home": -110
+     },
+     "MGM": {
+      "away": -110,
+      "home": -110
+     }
+    }
+   }
   },
   {
    "hash": "31395adcc0dbb2dda463b8cd8d72fe88b706d731d0ae1a5df26ae0bb8bd498fb",
