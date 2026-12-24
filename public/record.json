@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-23T15:37:30-05:00",
+ "updated": "2026-12-23T22:37:31-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -3457,7 +3457,80 @@
   },
   {
    "hash": "7abc74c48a6a79c9b43dd005a042cfe65453b057185966d5e331cce9bc06ab42",
-   "ts": "2026-12-23T11:37:31-05:00"
+   "ts": "2026-12-23T11:37:31-05:00",
+   "nonce": "e25bb3be0df918cefc76646926783dbc",
+   "price": -104,
+   "legs": [
+    {
+     "book": "FD",
+     "market": "N-1223-7ad433-spread@7.5",
+     "price": -104,
+     "side": "away"
+    }
+   ],
+   "game": {
+    "id": "N-1223-7ad433",
+    "wire": "N-1223-7ad433",
+    "eventId": "7ad4333a30fe80a84de777d5dd36bf15",
+    "sport": "NBA",
+    "kickoff": "2026-12-23T22:10:00-05:00",
+    "away": {
+     "name": "Dallas",
+     "abbr": "DAL",
+     "record": ""
+    },
+    "home": {
+     "name": "Sacramento",
+     "abbr": "SAC",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "N-1223-7ad433-spread@7.5",
+      "gameId": "N-1223-7ad433",
+      "kind": "spread",
+      "line": 7.5,
+      "featured": "away",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": -115,
+        "home": -105
+       },
+       "FD": {
+        "away": -104,
+        "home": -118
+       },
+       "MGM": {
+        "away": -110,
+        "home": -108
+       }
+      },
+      "pin": {
+       "away": -112,
+       "home": 100
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-23T21:37:30-05:00",
+    "ref": "median",
+    "prices": {
+     "DK": {
+      "away": -105,
+      "home": -116
+     },
+     "FD": {
+      "away": -105,
+      "home": -115
+     },
+     "MGM": {
+      "away": -105,
+      "home": -112
+     }
+    }
+   }
   }
  ]
 }
