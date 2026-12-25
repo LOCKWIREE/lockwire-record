@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-25T11:37:29-05:00",
+ "updated": "2026-12-25T13:07:30-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -3542,7 +3542,84 @@
   },
   {
    "hash": "473314646ed6d175b74810733c7f6133cb2ae8fb927a9cdeac38575e337772c7",
-   "ts": "2026-12-25T11:37:30-05:00"
+   "ts": "2026-12-25T11:37:30-05:00",
+   "nonce": "7402ac1b50ac003a470f4dac998bb998",
+   "price": -115,
+   "legs": [
+    {
+     "book": "MGM",
+     "market": "W-1225-2828c0-spread@-3.5",
+     "price": -115,
+     "side": "away"
+    }
+   ],
+   "game": {
+    "id": "W-1225-2828c0",
+    "wire": "W-1225-2828c0",
+    "eventId": "2828c07018dfafbe96aba205809cc7ac",
+    "sport": "NFL",
+    "kickoff": "2026-12-25T13:00:00-05:00",
+    "away": {
+     "name": "Green Bay",
+     "abbr": "GB",
+     "record": ""
+    },
+    "home": {
+     "name": "Chicago",
+     "abbr": "CHI",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "W-1225-2828c0-spread@-3.5",
+      "gameId": "W-1225-2828c0",
+      "kind": "spread",
+      "line": -3.5,
+      "featured": "away",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": -116,
+        "home": -103
+       },
+       "FD": {
+        "away": -120,
+        "home": 100
+       },
+       "MGM": {
+        "away": -115,
+        "home": 105
+       }
+      },
+      "pin": {
+       "away": -123,
+       "home": 111
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-25T12:37:31-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": -122,
+     "home": 111
+    },
+    "prices": {
+     "DK": {
+      "away": -116,
+      "home": -103
+     },
+     "FD": {
+      "away": -120,
+      "home": 100
+     },
+     "MGM": {
+      "away": -115,
+      "home": 105
+     }
+    }
+   }
   },
   {
    "hash": "3624a124cb633ae08afb1a066aa1bc05662378bd403ee2d6a55d1bbfcb998d7a",
