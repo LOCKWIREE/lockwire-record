@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-25T13:07:30-05:00",
+ "updated": "2026-12-25T17:07:32-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -3623,7 +3623,83 @@
   },
   {
    "hash": "3624a124cb633ae08afb1a066aa1bc05662378bd403ee2d6a55d1bbfcb998d7a",
-   "ts": "2026-12-25T11:37:30-05:00"
+   "ts": "2026-12-25T11:37:30-05:00",
+   "nonce": "dd03bdfd89151bedb46430d976bc226b",
+   "price": -108,
+   "legs": [
+    {
+     "book": "DK",
+     "market": "N-1225-dfd908-moneyline",
+     "price": -108,
+     "side": "home"
+    }
+   ],
+   "game": {
+    "id": "N-1225-dfd908",
+    "wire": "N-1225-dfd908",
+    "eventId": "dfd908bad3a3bfcae9e08bf128273b18",
+    "sport": "NBA",
+    "kickoff": "2026-12-25T17:00:00-05:00",
+    "away": {
+     "name": "Philadelphia",
+     "abbr": "PHI",
+     "record": ""
+    },
+    "home": {
+     "name": "L.A. Lakers",
+     "abbr": "LAL",
+     "record": ""
+    },
+    "markets": [
+     {
+      "id": "N-1225-dfd908-moneyline",
+      "gameId": "N-1225-dfd908",
+      "kind": "moneyline",
+      "featured": "home",
+      "ref": "PIN",
+      "prices": {
+       "DK": {
+        "away": -110,
+        "home": -108
+       },
+       "FD": {
+        "away": -104,
+        "home": -112
+       },
+       "MGM": {
+        "away": -102,
+        "home": -115
+       }
+      },
+      "pin": {
+       "away": 104,
+       "home": -113
+      }
+     }
+    ]
+   },
+   "close": {
+    "at": "2026-12-25T16:37:30-05:00",
+    "ref": "PIN",
+    "pin": {
+     "away": 117,
+     "home": -127
+    },
+    "prices": {
+     "DK": {
+      "away": 109,
+      "home": -129
+     },
+     "FD": {
+      "away": 104,
+      "home": -122
+     },
+     "MGM": {
+      "away": 110,
+      "home": -130
+     }
+    }
+   }
   }
  ]
 }
