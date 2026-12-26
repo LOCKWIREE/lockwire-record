@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "lockwire-record",
  "started": "2026-12-06T19:25:03-05:00",
- "updated": "2026-12-25T17:07:32-05:00",
+ "updated": "2026-12-26T08:07:35-05:00",
  "locks": [
   {
    "hash": "1227d61025d4cda1372ceebad44d67cfc1c7543666b11e20a5c7ed3b2fa45fec",
@@ -3619,6 +3619,10 @@
       "home": 105
      }
     }
+   },
+   "final": {
+    "away": 19,
+    "home": 21
    }
   },
   {
@@ -3699,6 +3703,10 @@
       "home": -130
      }
     }
+   },
+   "final": {
+    "away": 126,
+    "home": 104
    }
   }
  ]
